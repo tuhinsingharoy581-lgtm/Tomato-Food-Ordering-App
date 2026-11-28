@@ -25,7 +25,7 @@ const FoodDisplay = ({ category }) => {
 
   // The heading changes so it's always obvious what you're looking at.
   const heading = query
-    ? `Results for "₹{searchQuery.trim()}"`
+    ? `Results for "${searchQuery.trim()}"`
     : category === "All"
       ? "Top dishes near you"
       : `${category} dishes`;

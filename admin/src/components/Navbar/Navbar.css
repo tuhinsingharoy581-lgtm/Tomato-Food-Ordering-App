@@ -2,14 +2,35 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 8px 4%;
+    padding: 10px 4%;
+    background-color: #ffffff;
+    border-bottom: 1px solid #ececec;
+}
+.navbar-brand{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.navbar-badge{
+    font-size: 12px;
+    font-weight: 600;
+    color: #FF4C24;
+    background-color: #fff0ed;
+    border: 1px solid #ffd2c7;
+    padding: 4px 10px;
+    border-radius: 50px;
+    letter-spacing: 0.3px;
 }
 .navbar .logo{
     /* image.jpeg is square, so size by height. */
-    height: 56px;
+    height: 52px;
     width: auto;
     object-fit: contain;
 }
 .navbar .profile{
     width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #ffe0d7;
 }

@@ -57,7 +57,7 @@ const Navbar = () => {
     <div className='navbar'>
 
       <Link to='/'>
-        <img className='logo' src={assets.logo} alt="Zavora" />
+        <img className='logo' src={assets.logo} alt="Tomato" />
       </Link>
 
       <ul className="navbar-menu">

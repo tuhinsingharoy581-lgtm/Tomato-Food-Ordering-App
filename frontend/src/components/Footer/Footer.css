@@ -27,15 +27,25 @@
 .footer-content-left h2, .footer-content-center h2, .footer-content-right h2{
     color: white;
 }
-.footer-social-icons img{
-    width: 40px;
+.footer li{
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+.footer li:hover{
+    color: #FF4C24;
 }
 .footer-social-icons{
     display: flex;
     gap: 15px;
 }
-.footer li{
+.footer-social-icons img{
+    width: 40px;
     cursor: pointer;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+.footer-social-icons img:hover{
+    transform: translateY(-2px);
+    opacity: 0.85;
 }
 .footer hr{
     width: 100%;

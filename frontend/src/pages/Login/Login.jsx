@@ -61,7 +61,7 @@ const Login = () => {
 
             {/* LEFT SIDE — brand panel */}
             <div className="login-brand">
-                <img src={assets.logo} alt="Zavora" className='login-brand-logo' />
+                <img src={assets.logo} alt="Tomato" className='login-brand-logo' />
                 <h1>Every bite, a story.</h1>
                 <p>
                     Sign in to browse the menu, build your cart and track your
@@ -73,7 +73,7 @@ const Login = () => {
             <div className="login-form-side">
                 <form className='login-card' onSubmit={onSubmit}>
 
-                    <img src={assets.logo} alt="Zavora" className='login-card-logo' />
+                    <img src={assets.logo} alt="Tomato" className='login-card-logo' />
 
                     <h2>{currState === "Login" ? "Welcome back" : "Create your account"}</h2>
                     <p className='login-card-subtitle'>

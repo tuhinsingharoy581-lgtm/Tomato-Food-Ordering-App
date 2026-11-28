@@ -7,12 +7,12 @@ const Footer = () => {
     <div className='footer' id='footer'>
       <div className="footer-content">
         <div className="footer-content-left">
-            <img className="footer-logo" src={assets.logo} alt="Zavora" />
-            <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.</p>
+            <img className="footer-logo" src={assets.logo} alt="Tomato" />
+            <p>Freshly prepared meals from your favourite local kitchens, delivered hot to your doorstep in minutes. Every dish is crafted with quality ingredients and care.</p>
             <div className="footer-social-icons">
-                <img src={assets.facebook_icon} alt="" />
-                <img src={assets.twitter_icon} alt="" />
-                <img src={assets.linkedin_icon} alt="" />
+                <img src={assets.facebook_icon} alt="Facebook" />
+                <img src={assets.twitter_icon} alt="Twitter" />
+                <img src={assets.linkedin_icon} alt="LinkedIn" />
             </div>
         </div>
         <div className="footer-content-center">
@@ -33,7 +33,7 @@ const Footer = () => {
         </div>
       </div>
       <hr />
-      <p className="footer-copyright">© 2026 Zavora - All Right Reserved.</p>
+      <p className="footer-copyright">© 2026 Tomato — All Rights Reserved.</p>
     </div>
   )
 }
