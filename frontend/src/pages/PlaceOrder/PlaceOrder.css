@@ -45,3 +45,109 @@
         flex-direction: column;
     }
 }
+
+.upi-modal-backdrop{
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.65);
+    backdrop-filter: blur(4px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    z-index: 1000;
+}
+
+.upi-modal{
+    width: 100%;
+    max-width: 400px;
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 24px;
+    text-align: center;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.upi-modal-header h3{
+    font-size: 22px;
+    font-weight: 600;
+    color: #1f1f1f;
+    margin-bottom: 4px;
+}
+
+.upi-modal-amount{
+    font-size: 16px;
+    color: #555;
+}
+
+.upi-modal-amount b{
+    color: #FF4C24;
+    font-size: 18px;
+}
+
+.upi-qr-wrap{
+    background: #0d0d0d;
+    border-radius: 14px;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+}
+
+.upi-qr-img{
+    width: 100%;
+    max-width: 260px;
+    max-height: 360px;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+.upi-modal-note{
+    font-size: 13px;
+    color: #6f6f6f;
+    line-height: 1.4;
+}
+
+.upi-modal-actions{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 4px;
+}
+
+.upi-confirm-btn{
+    border: none;
+    background: #FF4C24;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 600;
+    padding: 12px 18px;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.upi-confirm-btn:hover:not(:disabled){
+    background: #e23d18;
+}
+
+.upi-confirm-btn:disabled{
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+.upi-cancel-btn{
+    border: 1px solid #d9d9d9;
+    background: transparent;
+    color: #555;
+    font-size: 14px;
+    padding: 10px 18px;
+    border-radius: 50px;
+    cursor: pointer;
+}
+
+.upi-cancel-btn:hover:not(:disabled){
+    background: #f5f5f5;
+}
