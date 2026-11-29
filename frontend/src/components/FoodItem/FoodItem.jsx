@@ -8,10 +8,14 @@ const FoodItem = ({ image, name, price, desc , id }) => {
     const [itemCount, setItemCount] = useState(0);
     const {cartItems,addToCart,removeFromCart,url} = useContext(StoreContext);
 
+    const imageSrc = image?.startsWith("data:") || image?.startsWith("http")
+        ? image
+        : url + "/images/" + image;
+
     return (
         <div className='food-item'>
             <div className='food-item-img-container'>
-                <img className='food-item-image' src={url+"/images/"+image} alt="" />
+                <img className='food-item-image' src={imageSrc} alt="" />
                 {!cartItems[id]
                 ?<img className='add' onClick={() => addToCart(id)} src={assets.add_icon_white} alt="" />
                 :<div className="food-item-counter">
